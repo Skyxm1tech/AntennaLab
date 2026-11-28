@@ -1,2 +1,0 @@
-# AntennaLab
-Antenna calculator 
