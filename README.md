@@ -36,15 +36,6 @@ npm run preview    # serve the production build locally
 
 The service worker is generated only for production builds, so test the PWA with `npm run build && npm run preview`.
 
-## Deployment (GitHub Pages)
-
-The repository contains `.github/workflows/deploy.yml`.
-
-1. Commit `package-lock.json` (created by the first `npm install`); the workflow uses `npm ci`.
-2. Push to `main`.
-3. In the repository go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
-4. The site is published at `https://maksim-source-windows.github.io/AntennaLab/`.
-
 The base path comes from the `VITE_BASE` environment variable (`/AntennaLab/` in CI, `/` locally). If you rename the repository, change it in `.github/workflows/deploy.yml`. The app uses hash routing (`/#/calculator/dipole`), because GitHub Pages cannot rewrite unknown paths to `index.html`.
 
 ## Project structure
