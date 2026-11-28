@@ -29,13 +29,6 @@ npm run preview  # просмотр production-сборки
 
 Service Worker создаётся только в production-сборке: PWA проверяйте через `npm run build && npm run preview`.
 
-## Публикация на GitHub Pages
-
-1. Закоммитьте `package-lock.json` (появится после первого `npm install`): workflow использует `npm ci`.
-2. Отправьте код в ветку `main`.
-3. В репозитории: **Settings → Pages → Build and deployment → Source → GitHub Actions**.
-4. Сайт откроется по адресу `https://maksim-source-windows.github.io/AntennaLab/`.
-
 Подробности об архитектуре — в [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Лицензия
