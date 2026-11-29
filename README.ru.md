@@ -30,7 +30,3 @@ npm run preview  # просмотр production-сборки
 Service Worker создаётся только в production-сборке: PWA проверяйте через `npm run build && npm run preview`.
 
 Подробности об архитектуре — в [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-
-## Лицензия
-
-Пока не выбрана (предложена MIT). Файл `LICENSE` будет добавлен после согласования.
