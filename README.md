@@ -77,6 +77,3 @@ Screenshots are not included yet. Add them to `docs/screenshots/` and link them 
 - More RF tools (impedance matching networks, link budget, Smith chart).
 - More languages.
 
-## License
-
-Not chosen yet. MIT is proposed; a `LICENSE` file will be added once confirmed.
